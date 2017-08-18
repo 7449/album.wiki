@@ -1,1 +1,1 @@
-Welcome to the Album wiki!
+按右侧的 `pages` 使用说明！
