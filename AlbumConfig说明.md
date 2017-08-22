@@ -31,7 +31,10 @@
     
     //裁剪路径
     String uCropPath = null;
-    
+
+    //分页加载时一次加载多少张图片
+    int count = 200;
+
     // 图片页 Activity 的 Toolbar 一些设置
     int albumStatusBarColor = R.color.colorAlbumStatusBarColorDay;
     int albumToolbarBackground = R.color.colorAlbumToolbarBackgroundDay;
