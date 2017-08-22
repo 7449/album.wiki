@@ -78,7 +78,9 @@
     private int albumContentViewCameraDrawable = R.drawable.ic_camera_alt_black_24dp;
     private int albumContentViewCameraDrawableColor = R.color.colorAlbumContentViewCameraDrawableColorDay;
     private int albumContentItemCheckBoxDrawable = R.drawable.selector_album_item_check;
-    
+    private int albumContentEmptyDrawable = R.drawable.ic_camera_alt_black_24dp;
+    private int albumContentEmptyDrawableColor = R.color.colorAlbumContentEmptyDrawableColorDay;
+
     //预览页 一些设置
     private int albumPreviewTitle = R.string.preview_title;
     private int albumPreviewBackground = R.color.colorAlbumPreviewBackgroundDay;
