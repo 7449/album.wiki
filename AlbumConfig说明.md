@@ -35,6 +35,12 @@
     //分页加载时一次加载多少张图片
     int count = 200;
 
+    //如果sd卡根目录有图片的话扫描到的是0，这个可以设置sd卡根目录的显示名称
+    String sdName = "根目录";
+
+    //有可能会存在损坏的图片,是否过滤掉损坏的图片，默认不过滤
+    boolean filterImg = false;
+
     // 图片页 Activity 的 Toolbar 一些设置
     int albumStatusBarColor = R.color.colorAlbumStatusBarColorDay;
     int albumToolbarBackground = R.color.colorAlbumToolbarBackgroundDay;
