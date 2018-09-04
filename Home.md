@@ -20,14 +20,13 @@
 #### gradle添加
 
 
-    compile 'com.ydevelop:album:0.0.3'
+    compile 'com.ydevelop:album:0.0.4'
     // 如果项目中 依赖了 design 高版本包，那么可以不用单独依赖 RecyclerView
     // 因为 高版本的 design 已经包含了 RecyclerView
     compile "com.android.support:design:$designVersion"
     or
     compile "com.android.support:recyclerview-v7:$supportLibraryVersion"
 
-    // 这两个必须依赖，如果想使用 Glide 4.x  ，请自行实现 AlbumImageLoader
     compile "com.github.yalantis:ucrop:$ucropVersion"
     compile "com.github.bumptech.glide:glide:$glideVersion"
   
