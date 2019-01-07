@@ -33,14 +33,11 @@
   
 #### 示例
 
-        Album
-                .getInstance()
-                .setAlbumModels(new ArrayList<AlbumModel>())
-                .setOptions(new UCrop.Options())
-                .setAlbumImageLoader(new SimpleAlbumImageLoader())
-                .setConfig(new AlbumConfig())
-                .setAlbumListener(new SimpleAlbumListener())
-                .start(this);
+    Album
+            .instance
+            .apply {
+            // album config
+            }.start(this,uiClass)
 
 
 # 测试过的机型
