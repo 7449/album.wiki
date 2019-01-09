@@ -2,6 +2,13 @@
 
       选择图片，裁剪，拍照
 
+# 关于`ImageLoader`的`destroyLoader`使用问题
+
+`ImageLoader`的源码很简单,主要实现在`ImageLoaderImpl`里面,可以看到使用了`ViewModel`和`LiveData`掌控生命周期,但是有个问题就是
+`onActive`和`onInactive`调用的时机,不管是息屏或者按`home`回到桌面,再次进入的时候都会调用`startLoading`和`stopLoading`,
+其实扫描成功之后除非主动调用(例如滑动到底部或者拍照返回成功之后)是不需要再`startLoading`,所以这里处理的方法是在扫描成功之后立马
+调用`destroyLoader`，避免重复调用造成的`bug`,如果是`0.0.4`则没有这个问题,因为以前的版本是自己获取`Cursor`,则不存在这个问题
+
 # 简单使用
 
 #### Manifests.xml 添加
